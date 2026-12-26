@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# PixelForgeAI datasets and model artifacts
+dataset/raw/
+dataset/processed/
+checkpoints/
+final_model/
+outputs/
+logs/
+*.ckpt
+*.msgpack
+*.npz
+*.npy
